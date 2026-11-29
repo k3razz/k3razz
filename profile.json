@@ -1,7 +1,7 @@
 {
   "version": 1,
   "login": "k3razz",
-  "seed": "#A49589",
+  "seed": "#7B6F65",
   "seedFromAvatar": true,
   "scheme": "tonalSpot",
   "motion": true,
@@ -17,21 +17,23 @@
     "wave",
     "buttons"
   ],
-  "hidden": [],
+  "hidden": [
+    "buttons"
+  ],
   "hero": {
     "greeting": "Hi, I'm",
-    "name": "",
-    "subtitle": "I creating mods and cheats for games like Minecraft, Among Us, Counter-Strike 2.",
+    "name": "kerazz",
+    "subtitle": "I creating mods and cheats for games like: Counter-strike 2, Among Us, Minecraft.",
     "typing": true,
-    "avatarShape": "cookie12",
+    "avatarShape": "pill",
     "chips": [
       {
         "icon": "location_on",
-        "label": "Earth"
+        "label": "Ukraine, Dnepr"
       },
       {
         "icon": "code",
-        "label": "C++ · C# · Python"
+        "label": "Python · JavaScript · C++ · C# · Java"
       }
     ]
   },
@@ -40,15 +42,11 @@
     "items": [
       {
         "icon": "person",
-        "label": "Developer and designer"
+        "label": "Developer"
       },
       {
         "icon": "code",
         "label": "Mostly frontend"
-      },
-      {
-        "icon": "palette",
-        "label": "Into Material Design"
       }
     ]
   },
@@ -59,16 +57,28 @@
         "title": "Main",
         "items": [
           {
-            "icon": "brand:cpp",
-            "label": "C++"
-          },
-          {
-            "icon": "brand:cs",
-            "label": "C#"
+            "icon": "brand:javascript",
+            "label": "JavaScript"
           },
           {
             "icon": "brand:python",
             "label": "Python"
+          },
+          {
+            "icon": "brand:cplusplus",
+            "label": "C++"
+          },
+          {
+            "icon": "brand:sharp",
+            "label": "C#"
+          },
+          {
+            "icon": "brand:openjdk",
+            "label": "Java"
+          },
+          {
+            "icon": "brand:dotnet",
+            "label": ".Net"
           }
         ]
       },
@@ -80,10 +90,6 @@
             "label": "Git"
           },
           {
-            "icon": "brand:figma",
-            "label": "Figma"
-          },
-          {
             "icon": "brand:githubactions",
             "label": "GitHub Actions"
           },
@@ -92,8 +98,33 @@
             "label": "Claude"
           },
           {
-            "icon": "brand:chatgpt",
-            "label": "ChatGPT"
+            "icon": "brand:deepseek",
+            "label": "DeepSeek"
+          }
+        ]
+      },
+      {
+        "title": "Apps",
+        "items": [
+          {
+            "icon": "brand:spotify",
+            "label": "Spotify"
+          },
+          {
+            "icon": "brand:youtube",
+            "label": "YouTube"
+          },
+          {
+            "icon": "brand:tiktok",
+            "label": "TikTok"
+          },
+          {
+            "icon": "brand:blender",
+            "label": "Blender"
+          },
+          {
+            "icon": "brand:telegram",
+            "label": "Telegram"
           }
         ]
       }
@@ -101,8 +132,26 @@
   },
   "projects": {
     "source": "pinned",
-    "repos": [],
-    "overrides": {},
+    "repos": [
+      "pixel-garden",
+      "tiny-weather",
+      "echo-bot",
+      "dotfiles"
+    ],
+    "overrides": {
+      "pixel-garden": {
+        "shape": "clover"
+      },
+      "tiny-weather": {
+        "shape": "flower"
+      },
+      "echo-bot": {
+        "shape": "gem"
+      },
+      "dotfiles": {
+        "shape": "soft"
+      }
+    },
     "empty": "No description yet.",
     "fork": "Fork"
   },
@@ -124,18 +173,19 @@
     "days": "days"
   },
   "socials": {
-    "items": [
-      {
-        "icon": "brand:telegram",
-        "url": "https://t.me/explode_sc"
-      }
-    ],
+    "items": [],
     "variant": "chip",
     "fill": "tonal",
     "card": true
   },
   "buttons": {
     "items": [
+      {
+        "icon": "language",
+        "label": "My website",
+        "url": "https://example.com",
+        "style": "filled"
+      },
       {
         "icon": "book_2",
         "label": "All repositories",

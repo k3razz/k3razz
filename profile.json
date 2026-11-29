@@ -86,6 +86,14 @@
           {
             "icon": "brand:githubactions",
             "label": "GitHub Actions"
+          },
+          {
+            "icon": "brand:claude",
+            "label": "Claude"
+          },
+          {
+            "icon": "brand:chatgpt",
+            "label": "ChatGPT"
           }
         ]
       }

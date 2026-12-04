@@ -1,37 +1,37 @@
 {
- "key": "8e6feac4",
- "stars": 19,
- "contributions": 3497,
- "repos": 25,
+ "key": "c019cbe4",
+ "stars": 21,
+ "contributions": 3523,
+ "repos": 28,
  "followers": 5,
  "languages": [
+  [
+   "Java",
+   79173040
+  ],
   [
    "C#",
    50605220
   ],
   [
    "C++",
-   2848898
+   6744414
+  ],
+  [
+   "Kotlin",
+   3185074
+  ],
+  [
+   "C",
+   1751192
   ],
   [
    "Luau",
    592471
   ],
   [
-   "C",
-   216433
-  ],
-  [
-   "Lua",
-   40156
-  ],
-  [
    "CMake",
-   32508
-  ],
-  [
-   "HTML",
-   13121
+   153246
   ]
  ],
  "days": [
@@ -136,7 +136,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 26,
     "day": 4,
     "today": true
    },
@@ -144,7 +144,7 @@
   ]
  ],
  "streak": {
-  "current": 6,
+  "current": 7,
   "longest": 11
  },
  "pins": [
@@ -192,6 +192,15 @@
    ]
   },
   {
+   "name": "MoreGram",
+   "url": "https://github.com/k3razz/MoreGram",
+   "text": "Telegram for Android with 16,32,48,64 accounts",
+   "fork": false,
+   "stars": 2,
+   "language": "Java",
+   "topics": []
+  },
+  {
    "name": "Explode-SC",
    "url": "https://github.com/k3razz/Explode-SC",
    "text": "",
@@ -234,6 +243,24 @@
    "fork": false,
    "stars": 1,
    "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "ExteraGramDekstop",
+   "url": "https://github.com/k3razz/ExteraGramDekstop",
+   "text": "ExteraGram Dekstop port",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "exteraGram",
+   "url": "https://github.com/k3razz/exteraGram",
+   "text": "Exteragram port for windows",
+   "fork": true,
+   "stars": 0,
+   "language": "Java",
    "topics": []
   },
   {
